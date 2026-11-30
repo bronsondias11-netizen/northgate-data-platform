@@ -1,0 +1,4 @@
+site_id,site_name,site_type,bed_capacity
+1,Downtown Shelter,shelter,100
+2,West Shelter,SHELTER,80
+3,Community Meals,Meal_Program,0
